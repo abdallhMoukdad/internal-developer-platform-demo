@@ -43,6 +43,10 @@ site
 # Local configuration files
 *.local.yaml
 
+# Local virtual environments
+.venv/
+.venv-generated-service/
+
 # Sensitive credentials
 *-credentials.yaml
 

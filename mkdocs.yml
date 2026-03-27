@@ -6,3 +6,5 @@ nav:
   - Architecture: docs/architecture.md
   - Golden Path: docs/golden-path.md
   - Operating Model: docs/operating-model.md
+  - Runbook: docs/runbook.md
+  - Interview Guide: docs/interview-guide.md

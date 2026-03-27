@@ -24,7 +24,7 @@ jobs:
           pip install -r requirements.txt -r requirements-dev.txt
 
       - name: Run tests
-        run: pytest
+        run: PYTHONPATH=. pytest
 
       - name: Build image
         run: docker build -t ${{ values.name }}:ci .

@@ -20,6 +20,20 @@ yarn start
 
 The frontend runs on `http://localhost:3000` and the backend runs on `http://localhost:7007`.
 
+## Verification
+
+```sh
+bash ./scripts/verify.sh
+```
+
+This verifies the Backstage workspace plus the generated-service example.
+
+If your local network is too flaky for a full Backstage dependency install, you can still validate the generated-service example and workflow assets with:
+
+```sh
+SKIP_WORKSPACE=1 bash ./scripts/verify.sh
+```
+
 ## Current Platform Scope
 
 - `catalog/`: platform entities for systems, teams, services, and resources
@@ -28,3 +42,13 @@ The frontend runs on `http://localhost:3000` and the backend runs on `http://loc
 - `examples/generated-service/`: sample service generated from the golden path
 - `packages/app`: frontend shell and navigation branding
 - `packages/backend`: backend plugin composition
+
+## Platform Story
+
+This portal intentionally connects the other portfolio repos into one platform narrative:
+
+- `terraform-aws-network-foundation` models the infrastructure baseline
+- `gitops-k8s-delivery` models the delivery path and GitOps workflow
+- `observability-sre-lab` models the operational surface after deployment
+
+The golden path template turns those building blocks into a repeatable starting point for new services.

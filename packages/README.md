@@ -1,9 +1,5 @@
-# The Packages Folder
+# Packages
 
-This is where your own applications and centrally managed libraries live, each
-in a separate folder of its own.
+`packages/app` contains the portal frontend and navigation shell.
 
-From the start there's an `app` folder (for the frontend) and a `backend` folder
-(for the Node backend), but you can also add more modules in here that house
-your core additions and adaptations, such as themes, common React component
-libraries, utilities, and similar.
+`packages/backend` contains the plugin composition and backend runtime.

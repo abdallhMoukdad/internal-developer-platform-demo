@@ -6,7 +6,7 @@ install:
 	$(PYTHON) -m pip install -r requirements.txt -r requirements-dev.txt
 
 test:
-	$(PYTHON) -m pytest
+	PYTHONPATH=. $(PYTHON) -m pytest
 
 run:
 	$(PYTHON) -m uvicorn app.main:app --reload --port ${{ values.port }}
