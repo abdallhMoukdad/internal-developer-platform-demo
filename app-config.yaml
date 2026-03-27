@@ -47,7 +47,18 @@ catalog:
     entityFilename: catalog-info.yaml
     pullRequestBranchName: platform-portal-integration
   rules:
-    - allow: [Component, System, API, Resource, Domain, Group, User, Template, Location]
+    - allow:
+        [
+          Component,
+          System,
+          API,
+          Resource,
+          Domain,
+          Group,
+          User,
+          Template,
+          Location,
+        ]
   locations:
     - type: file
       target: ../../catalog-info.yaml

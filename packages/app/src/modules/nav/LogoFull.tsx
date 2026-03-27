@@ -35,15 +35,19 @@ export const LogoFull = () => {
       role="img"
       aria-label="Platform Portal"
     >
-      <rect className={classes.icon} x="0" y="4" width="28" height="28" rx="10" />
+      <rect
+        className={classes.icon}
+        x="0"
+        y="4"
+        width="28"
+        height="28"
+        rx="10"
+      />
       <path
         className={classes.accent}
         d="M9 13h10c3.31 0 6 2.69 6 6s-2.69 6-6 6h-4v-4h4a2 2 0 0 0 0-4H9z"
       />
-      <path
-        className={classes.accent}
-        d="M9 13h4v12H9z"
-      />
+      <path className={classes.accent} d="M9 13h4v12H9z" />
       <text className={classes.title} x="40" y="17">
         Platform Portal
       </text>

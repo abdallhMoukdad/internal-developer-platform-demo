@@ -2,3 +2,8 @@ dist
 dist-types
 coverage
 .vscode
+.yarn
+.venv-generated-service
+**/.venv
+**/.pytest_cache
+**/charts/**/templates

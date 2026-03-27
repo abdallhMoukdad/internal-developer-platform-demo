@@ -1,5 +1,5 @@
-nameOverride: ""
-fullnameOverride: ""
+nameOverride: ''
+fullnameOverride: ''
 
 image:
   repository: ghcr.io/example/employee-ops-api
@@ -8,7 +8,7 @@ image:
 
 serviceAccount:
   create: true
-  name: ""
+  name: ''
 
 service:
   type: ClusterIP
@@ -17,7 +17,7 @@ service:
 
 ingress:
   enabled: false
-  className: ""
+  className: ''
   hosts:
     - host: employee-ops-api.example.internal
       paths:
