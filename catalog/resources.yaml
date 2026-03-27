@@ -1,0 +1,57 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: aws-network-foundation
+  title: AWS Network Foundation
+  description: Terraform-managed AWS networking foundation for platform workloads.
+  tags:
+    - terraform
+    - aws
+    - networking
+  links:
+    - url: https://github.com/abdallhMoukdad/terraform-aws-network-foundation
+      title: GitHub Repository
+      icon: github
+spec:
+  type: infrastructure
+  owner: platform-engineering
+  system: developer-platform
+---
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: gitops-delivery-pipeline
+  title: GitOps Delivery Pipeline
+  description: Standard delivery path for services using GitHub Actions, container registry publication, Helm, and Argo CD sync.
+  tags:
+    - delivery
+    - gitops
+    - cicd
+  links:
+    - url: https://github.com/abdallhMoukdad/gitops-k8s-delivery
+      title: Delivery Reference Repository
+      icon: github
+spec:
+  type: delivery
+  owner: platform-engineering
+  system: developer-platform
+---
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: observability-lab
+  title: Observability Lab
+  description: Shared reference stack for metrics, logs, traces, dashboards, alerts, and incident drills.
+  tags:
+    - observability
+    - grafana
+    - opentelemetry
+  links:
+    - url: https://github.com/abdallhMoukdad/observability-sre-lab
+      title: Observability Reference Repository
+      icon: github
+spec:
+  type: observability
+  owner: platform-engineering
+  system: developer-platform

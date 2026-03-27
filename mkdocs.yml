@@ -1,0 +1,7 @@
+site_name: Platform Portal
+site_description: Internal developer platform demo documentation
+repo_url: https://github.com/abdallhMoukdad/internal-developer-platform-demo
+nav:
+  - Overview: docs/index.md
+  - Architecture: docs/architecture.md
+  - Operating Model: docs/operating-model.md

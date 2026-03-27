@@ -1,0 +1,46 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gitops-k8s-delivery
+  title: GitOps Kubernetes Delivery
+  description: Reference service delivery stack using GitHub Actions, GHCR, Helm, and Argo CD.
+  tags:
+    - kubernetes
+    - argocd
+    - github-actions
+  links:
+    - url: https://github.com/abdallhMoukdad/gitops-k8s-delivery
+      title: GitHub Repository
+      icon: github
+spec:
+  type: service
+  lifecycle: production
+  owner: platform-engineering
+  system: developer-platform
+  dependsOn:
+    - resource:default/aws-network-foundation
+    - resource:default/gitops-delivery-pipeline
+    - resource:default/observability-lab
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: observability-sre-lab
+  title: Observability and SRE Lab
+  description: Reference operating stack for metrics, logs, traces, dashboards, and alerting.
+  tags:
+    - observability
+    - sre
+    - opentelemetry
+  links:
+    - url: https://github.com/abdallhMoukdad/observability-sre-lab
+      title: GitHub Repository
+      icon: github
+spec:
+  type: service
+  lifecycle: production
+  owner: platform-engineering
+  system: developer-platform
+  dependsOn:
+    - resource:default/observability-lab

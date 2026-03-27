@@ -2,12 +2,30 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: platform-portal
-  description: An example of a Backstage application.
-  # Example for optional annotations
-  # annotations:
-  #   github.com/project-slug: backstage/backstage
-  #   backstage.io/techdocs-ref: dir:.
+  title: Platform Portal
+  description: Developer portal demo that centralizes service ownership, golden path templates, and platform operations guidance.
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - backstage
+    - platform-engineering
+    - developer-experience
+  links:
+    - url: https://github.com/abdallhMoukdad/terraform-aws-network-foundation
+      title: Terraform Network Foundation
+      icon: github
+    - url: https://github.com/abdallhMoukdad/gitops-k8s-delivery
+      title: GitOps Delivery Reference
+      icon: github
+    - url: https://github.com/abdallhMoukdad/observability-sre-lab
+      title: Observability Reference
+      icon: github
 spec:
   type: website
-  owner: john@example.com
-  lifecycle: experimental
+  lifecycle: production
+  owner: platform-engineering
+  system: developer-platform
+  dependsOn:
+    - resource:default/aws-network-foundation
+    - resource:default/gitops-delivery-pipeline
+    - resource:default/observability-lab

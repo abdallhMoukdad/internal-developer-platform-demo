@@ -1,0 +1,19 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: engineering-platform
+  title: Engineering Platform
+  description: Shared platform capabilities used by product and infrastructure teams.
+spec:
+  owner: platform-engineering
+---
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: developer-platform
+  title: Developer Platform
+  description: The curated set of portal, delivery, infrastructure, and observability capabilities exposed to engineering teams.
+spec:
+  owner: platform-engineering
+  domain: engineering-platform
