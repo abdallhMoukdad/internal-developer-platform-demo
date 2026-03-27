@@ -1,0 +1,6 @@
+apiVersion: v2
+name: employee-ops-api
+description: Helm chart for employee-ops-api
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

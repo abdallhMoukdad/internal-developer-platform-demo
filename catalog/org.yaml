@@ -10,6 +10,16 @@ spec:
   children: []
 ---
 apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: internal-tools
+  title: Internal Tools
+  description: Owns internal applications that run on the platform golden path.
+spec:
+  type: team
+  children: []
+---
+apiVersion: backstage.io/v1alpha1
 kind: User
 metadata:
   name: abdallh-moukdad

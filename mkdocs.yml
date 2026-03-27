@@ -4,4 +4,5 @@ repo_url: https://github.com/abdallhMoukdad/internal-developer-platform-demo
 nav:
   - Overview: docs/index.md
   - Architecture: docs/architecture.md
+  - Golden Path: docs/golden-path.md
   - Operating Model: docs/operating-model.md

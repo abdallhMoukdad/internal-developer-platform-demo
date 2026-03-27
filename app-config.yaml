@@ -64,5 +64,13 @@ catalog:
     - type: file
       target: ../../catalog/org.yaml
 
+    - type: file
+      target: ../../templates/service-golden-path/template.yaml
+      rules:
+        - allow: [Template]
+
+    - type: file
+      target: ../../examples/generated-service/catalog-info.yaml
+
 permission:
   enabled: true

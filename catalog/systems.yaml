@@ -17,3 +17,22 @@ metadata:
 spec:
   owner: platform-engineering
   domain: engineering-platform
+---
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: internal-products
+  title: Internal Products
+  description: Business-facing internal tools built and operated on top of the platform.
+spec:
+  owner: internal-tools
+---
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: employee-operations
+  title: Employee Operations
+  description: Internal tooling system for employee workflows, approvals, and operational visibility.
+spec:
+  owner: internal-tools
+  domain: internal-products

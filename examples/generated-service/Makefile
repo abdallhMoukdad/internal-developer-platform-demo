@@ -1,0 +1,12 @@
+PYTHON ?= python3
+
+.PHONY: install test run
+
+install:
+	$(PYTHON) -m pip install -r requirements.txt -r requirements-dev.txt
+
+test:
+	$(PYTHON) -m pytest
+
+run:
+	$(PYTHON) -m uvicorn app.main:app --reload --port 8080
